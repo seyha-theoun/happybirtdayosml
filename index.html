@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday My Love ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="song.mp3" type="audio/mpeg" />
+</audio>
+
+<div class="enter">
+  💖 Tap to Enter 💖
+</div>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts">
+      <span>❤</span><span>❤</span><span>❤</span><span>❤</span> <span>❤</span
+      ><span>❤</span><span>❤</span><span>❤</span>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Happy Birthday 💖</h1>
+      <h2>My Beautiful Girl</h2>
+      <p>You are my happiness, my smile, my everything.</p>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="message">
+      <h2>💌 A Message for You</h2>
+      <p>
+        On this special day, I just want you to know how much I love you. Thank
+        you for being in my life and making every moment beautiful.
+      </p>
+      <p>I promise to love you today, tomorrow, and always ❤️</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+      <h2>📸 Our Memories</h2>
+      <div class="photos">
+        <a href="image/baby.jpg" target="_blank"
+          ><img src="image/baby.jpg"
+        /></a>
+        <a href="image/baby1.jpg" target="_blank"
+          ><img src="image/baby1.jpg"
+        /></a>
+        <a href="image/baby2.jpg" target="_blank"
+          ><img src="image/baby2.jpg"
+        /></a>
+        <a href="image/baby3.jpg" target="_blank"
+          ><img src="image/baby3.jpg"
+        /></a>
+        <a href="image/baby4.jpg" target="_blank"
+          ><img src="image/baby4.jpg"
+        /></a>
+        <a href="image/baby5.jpg" target="_blank"
+          ><img src="image/baby5.jpg"
+        /></a>
+        <a href="image/baby7.jpg" target="_blank"
+          ><img src="image/baby7.jpg"
+        /></a>
+        <a href="image/baby6.MP4" target="_blank">
+          <video src="image/baby8.MP4" muted autoplay loop></video>
+        </a>
+      </div>
+    </section>
+
+    <!-- SURPRISE -->
+    <section class="surprise">
+      <h2>🎁 Surprise</h2>
+      <p>
+        You are the best gift life has ever given me. Happy Birthday, my love 💕
+      </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Made with ❤️ by Me</p>
+    </footer>
+  </body>
+<script>
+  const enter = document.querySelector(".enter");
+  const music = document.getElementById("bgMusic");
+
+  enter.addEventListener("click", () => {
+    music.play();
+    enter.style.display = "none";
+  });
+</script>
+
+</html>
